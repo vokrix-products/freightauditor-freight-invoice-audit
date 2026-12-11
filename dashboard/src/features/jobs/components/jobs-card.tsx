@@ -37,7 +37,7 @@ import {
 } from '../data/jobs'
 import { AnimatedCircularProgressBar } from '@/components/magicui/animated-circular-progress-bar'
 
-const BILLING_WEBHOOK_URL = 'https://web-production-6adc6.up.railway.app'
+const BILLING_WEBHOOK_URL = 'https://billing.vokrix.co'
 // A build-time env var arrives as an empty string when it is unset, and `??`
 // does not catch that - the empty price was posted and the billing service
 // answered 400. Trimmed so whitespace fails the same way as absent.
